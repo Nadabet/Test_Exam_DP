@@ -1,0 +1,11 @@
+<aspectj>
+    <aspects>
+        <aspect name="com.neuralnetwork.aop.LoggingAspect"/>
+        <aspect name="com.neuralnetwork.aop.SecurityAspect"/>
+    </aspects>
+
+    <weaver options="-verbose -showWeaveInfo">
+        <include within="com.neuralnetwork..*"/>
+    </weaver>
+</aspectj>
+
